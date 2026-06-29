@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ALL CSS PROPERTIES</title>
+        <link rel="stylesheet" href="style.css" title="all css properties" type="text/css">
+        <style>
+                /* फिक्स्ड बैकग्राउंड इमेज - जय सियाराम की छवि को पूरा दिखाने के लिए */
+                body {
+                        /* यहाँ अपनी इमेज का सही नाम (जैसे: सियाराम.jpg या जो भी नाम हो) डालें */
+                        background-image: url('Jay_siyaram.jpg'); 
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        background-position: center top;
+                        /* इमेज एक जगह रुकी रहेगी और बाकी चीजें इसके ऊपर स्क्रॉल होंगी */
+                        background-attachment: fixed; 
+                        color: #ffffff;
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        margin: 0;
+                        padding: 20px;
+                }
+
+                /* पारदर्शी ग्लास कंटेनर - इससे पीछे की इमेज पूरी साफ झलकेगी */
+                .content-wrapper {
+                        /* बहुत ही हल्का ट्रांसपेरेंट वाइट शेड ताकि बैकग्राउंड इमेज 100% साफ दिखे */
+                        background: rgba(255, 255, 255, 0.12); 
+                        backdrop-filter: blur(5px); /* हल्का सा धुंधलापन ताकि टेक्स्ट पढ़ने में आए */
+                        max-width: 900px;
+                        margin: 30px auto;
+                        padding: 30px;
+                        border-radius: 20px;
+                        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+                        border: 1px solid rgba(255, 255, 255, 0.2);
+                }
+
+                /* मुख्य हेडिंग्स का रंग */
+                h1, h2, h3 {
+                        color: #ffffff;
+                        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+                }
+
+                h1 {
+                        border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+                        padding-bottom: 10px;
+                        font-size: 28px;
+                }
+
+                h2 { font-size: 24px; color: #00f3ff; }
+
+                /* लिंक्स को बटन जैसा और सुंदर लुक */
+                a {
+                        display: inline-block;
+                        color: #ffffff;
+                        text-decoration: none;
+                        background: rgba(0, 243, 255, 0.2);
+                        padding: 10px 20px;
+                        border-radius: 8px;
+                        transition: 0.3s;
+                        margin-bottom: 10px;
+                        font-weight: bold;
+                        border: 1px solid rgba(0, 243, 255, 0.4);
+                }
+                a:hover {
+                        background: #00f3ff;
+                        color: #000000;
+                        transform: translateY(-2px);
+                }
+
+                /* सुंदर पतली हॉरिजॉन्टल लाइन */
+                hr {
+                        border: none;
+                        height: 2px;
+                        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+                        margin: 40px 0;
+                        width: 100% !important;
+                }
+
+                /* प्रीमियम और शांत टाइम टेबल (लाल रंग पूरी तरह हटा दिया है) */
+                table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        background: rgba(255, 255, 255, 0.9); /* टेबल का बैकग्राउंड साफ वाइट रहेगा */
+                        color: #333333; /* टेक्स्ट का कलर डार्क ग्रे ताकि साफ दिखे */
+                        border-radius: 12px;
+                        overflow: hidden;
+                        margin: 25px 0;
+                        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+                }
+
+                th, td {
+                        padding: 14px 18px;
+                        text-align: left;
+                        border-bottom: 1px solid #e0e0e0;
+                }
+
+                /* टेबल हेडर को एक बहुत ही प्यारा स्काई ब्लू (Sky Blue) लुक दिया है */
+                th {
+                        background-color: #00bfff; 
+                        color: #ffffff;
+                        font-size: 16px;
+                        font-weight: bold;
+                        text-transform: uppercase;
+                        letter-spacing: 1px;
+                }
+
+                /* एक छोड़कर एक रो (Row) का बैकग्राउंड हल्का सा अलग ताकि पढ़ने में आसानी हो */
+                tr:nth-child(even) {
+                        background-color: #f8f9fa;
+                }
+
+                tr:hover {
+                        background-color: #e6f7ff; /* माउस ले जाने पर हल्का नीला ग्लो */
+                }
+
+                /* इमेज और फ्लोट सेक्शन */
+                img {
+                        border-radius: 12px;
+                        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+                        margin-right: 20px;
+                        max-width: 200px;
+                        float: left;
+                }
+
+                .float-container {
+                        overflow: auto;
+                        padding: 15px;
+                }
+        </style>
+</head>
+
+<body>
+
+<div class="content-wrapper">
+
+        <h2>PROPERTIES RELATED TO TEXT AND BACKGROUND</h2>
+        <div>
+                <h3>html is <b class="class15"><s>a programing language</s></b> 
+                <strong class="class14">not a programing language</strong> like C, C++, JAVA, etc.<br><br>
+                HTML is a simple language, but following Security rules is very important.<br><br>
+                THANKS</h3>
+        </div>
+
+        <hr>
+
+        <h2>PROPERTIES RELATED TO CLASS</h2>
+        <a href="Chemical_Equations_And_Reaction.html">CHEMICAL REACTION AND EQUATION</a><br>
+        <a class="section1" href="Acid_Base_And_Salt.html">ACID SALT AND BASE</a><br>
+        <a class="section2" href="HEREDITY.html">HEREDITY</a>
+
+        <hr>
+
+        <h1>BACKGROUND COLOR PRACTICE</h1>
+        <!-- आपकी पुरानी सीएसएस क्लासेस की प्रैक्टिस यहाँ सुरक्षित है -->
+        <p class="class1">KULDEEP JANGRA</p>
+        <p class="class2">KULDEEP JANGRA</p>
+        <p class="class3">KULDEEP JANGRA</p>
+        <p class="class4">KULDEEP JANGRA</p>
+        <p class="class5">KULDEEP JANGRA</p>
+        <p class="class6">KULDEEP JANGRA</p>
+        <p class="class7">KULDEEP JANGRA</p>
+
+        <hr>
+
+        <h1>PROPERTIES RELATED TO BORDER</h1>
+        <p class="subject1" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject2" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject3" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject4" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject5" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject6" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject7" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+        <p class="subject8" style="text-indent: 0px; padding-left: 10px; font-size: 22px; color: white; font-weight: bold;"> 
+                NAME : KULDEEP JANGRA <br> CLASS : 10TH 'B' <br> ROLL NO : 17170615
+        </p>
+
+        <br>
+        <p class="classandsubjectcombo" style="color: white; word-spacing: 8px; font-size: 20px; margin-bottom: 50px;">
+                India is one of the oldest civilizations in the world, spanning a period of more than 4,000 years, and witnessing the function of several customs and traditions , which are reflective of the rich culture and heritage of the country...
+        </p>
+
+        <hr>
+
+        <h2 style="text-align: center; font-size: 30px; color: #ffffff; margin-bottom: 25px; text-shadow: 2px 2px 5px rgba(0,0,0,0.5);">TIME TABLE</h2>
+        
+        <!-- नई सुंदर स्काई-ब्लू थीम वाली टेबल -->
+        <table> 
+                <tr>
+                        <th class="A">TIME</th>
+                        <th class="B">TASK</th>
+                </tr>
+                <tr><th>05:00 - 06:00</th><td>योगा और व्यायाम</td></tr>
+                <tr><th>06:00 - 07:00</th><td>तेजपुर सुंदर लिखने का प्रशिक्षण</td></tr>
+                <tr><th>07:00 - 08:00</th><td>इंग्लिश ग्रामर</td></tr>
+                <tr><th>08:00 - 10:00</th><td>घर का काम</td></tr>
+                <tr><th>10:00 - 12:00</th><td>11थ क्लास की समाजिक विज्ञान</td></tr>
+                <tr><th>12:00 - 01:30</th><td>11थ क्लास की इंग्लिश</td></tr>
+                <tr><th>02:00 - 04:00</th><td>वाक्य रचना</td></tr>
+                <tr><th>04:00 - 04:30</th><td>नए शब्द सीखना</td></tr>
+                <tr><th>04:30 - 06:00</th><td>फिजिकल एक्सरसाइज</td></tr>
+                <tr><th>08:00 - 10:00</th><td>10थ क्लास की साइंस</td></tr>
+                <tr><th>10:00 - 01:00</th><td>11थ ,10थ की गणित</td></tr>
+        </table>
+
+        <hr>
+
+        <h1>CSS OUTLINE</h1>
+        <p class="date1" style="color: white; font-size: 25px; margin-left: 20px; margin-bottom: 70px;"> 
+                THIS IS THE MY FIRST CSS OUTLINE PRACTICAL <br> <br>
+                OUTLINE WIDTH : 10px <br>
+                OUTLINE COLOR : sky-blue <br>
+                OUTLINE STYLE : inset <br>
+                OUTLINE OFFSET : 5px <br><br>
+                BORDER WIDTH : 5px <br>
+                BORDER COLOR : cyan  <br>
+                BORDER STYLE : outset <br>
+        </p>
+
+        <hr>
+
+        <h1>CSS FLOAT</h1>
+        <div class="float-container">
+                <img src="INDIA.jpg" alt="Our Country">
+                <p style="margin: 0; font-size: 18px; line-height: 1.6;">
+                        India is one of the oldest civilizations in the world, spanning a period of more than 4,000 years, and witnessing the function of several customs and traditions , which are reflective of the rich culture and heritage of the country. the history of the Nissan gives a glimpse into the magnanimity if its evolution - from country reeling under colonialism...
+                </p>
+        </div>
+        
+</div>
+
+</body>
+</html>

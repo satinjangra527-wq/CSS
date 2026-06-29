@@ -1,0 +1,60 @@
+@media print {
+        * {-webkit-print-color-adjust: exact !important; print-color-adjust: exact !important;}
+            
+body {background-image: url("Jay_siyaram.jpg") !important; background-color: White !important;}
+    }
+
+body{color: skyblue; background-repeat: repeat; background-image:url("Jay_siyaram.jpg"); font-family: Arial, Helvetica, sans-serif; font-style: italic; font-size: 15px; width: 750px; margin-bottom: 40px;}
+
+P{text-indent: 20px; text-align: left; word-spacing: 8px; letter-spacing: 1px;}
+
+strong.class14{text-decoration: underline; text-transform: capitalize;}
+
+
+h2,h1{font-weight: bold; color: black;}
+
+b.class15{font-variant: small-caps;}
+
+A{color: cyan;}
+A.section1{color: skyblue;}
+A.section2{color: blue;}
+
+p.class1{color: white; background-color: #ff0000; font-size: 35px; width: 340px; font-weight: bold;}
+p.class2{color: white; background-color: orange; font-size: 35px;width: 340px; font-weight: bold;}
+p.class3{color: white; background-color: #ffff00; font-size: 35px;width: 340px; font-weight: bold;}
+p.class4{color: white; background-color: #008000; font-size: 35px;width: 340px; font-weight: bold;}
+p.class5{color: white; background-color: #008; font-size: 35px;width: 340px; font-weight: bold;}
+p.class6{color: white; background-color: indigo; font-size: 35px;width: 340px; font-weight: bold;}
+p.class7{color: white; background-color: violet; font-size: 35px;width: 340px; font-weight: bold;}
+
+p.subject1{border-style: dotted; border-color: #ff0000; border-width: 10px; width: 321px;}
+
+p.subject2{border-style: dashed; border-color: orange; border-width: 10px; width: 321px;}
+
+p.subject3{border-style: double; border-color: yellow; border-width: 10px; width: 321px;}
+
+p.subject4{border-style: solid; border-color: #008000; border-width: 10px; width: 321px;}
+
+p.subject5{border-style: groove; border-color: blue; border-width: 10px; width: 321px;}
+
+p.subject6{border-style: ridge; border-color: skyblue; border-width: 10px; width: 321px;}
+
+p.subject7{border-style: inset; border-color: indigo; border-width: 10px; width: 321px;}
+
+p.subject8{border-style: outset; border-color: violet; border-width: 10px; width: 321px;}
+
+p.classandsubjectcombo{border-left: 20px #ff0000 dotted; border-right: 20px orange dashed; border-top: 20px lime double; border-bottom: 20px yellow solid; margin-left: 20px; margin-top: 40px; width: 400px;}
+
+table{font-size: 25px; background-color: white; border-radius: 5px; border-color: blue; border-width: 3px;}
+
+th.A,th{color:red; font-size: 30px; font-weight: bold; margin-left: 20px; margin-top: 30px; padding: 5px; height: 65px; width: 250px;}
+
+th.B{color:red; font-size: 30px; font-weight: bold; margin-left: 20px; margin-top: 30px; padding: 5px; height: 65px; width: 450px;}
+
+td{color: blue; font-size: 26px; width: 450px; text-indent: 20px;}
+
+p.date1{outline: 10px skyblue inset; outline-offset: 5px; width: 450px; border: 5px cyan outset; margin-top: 40px; margin-left: 40px;}
+
+img{float: right; width: 300px; height: 300px; margin-left: 15px;}
+
+font{color: blue; font-size: 20px;}
